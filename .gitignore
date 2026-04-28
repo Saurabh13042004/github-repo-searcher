@@ -1,0 +1,26 @@
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Claude Code
+.claude/
+
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+application-local.properties
+*.env
